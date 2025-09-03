@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    padding: 20px;
+    margin: 0;
+}
+
+#saludo-personalizado {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#btn-rojo {
+    background-color: #e74c3c;
+}
+
+#btn-verde {
+    background-color: #2ecc71;
+}
+
+#btn-azul {
+    background-color: #3498db;
+}
+
+#btn-rojo:hover {
+    background-color: #c0392b;
+}
+
+#btn-verde:hover {
+    background-color: #27ae60;
+}
+
+#btn-azul:hover {
+    background-color: #2980b9;
+}
+
+#contador {
+    font-size: 2em;
+    margin: 10px 0;
+    color: #2c3e50;
+}
+
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+#resultado-suma {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #27ae60;
+}

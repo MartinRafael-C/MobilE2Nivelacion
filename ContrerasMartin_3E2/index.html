@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Ejercicio 1: Saludo</title>
+<style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            padding: 50px;
+            transition: background-color 0.3s ease; /* Transición suave para el cambio de color */
+        }
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+
+
+
+
+</head>
+<body>
+    <div id="main-menu">
+    <h1>Menú de Ejercicios</h1>
+<button onclick="mostrarEjercicio('ejercicio1')">Ejercicio 1</button>
+<button onclick="mostrarEjercicio('ejercicio2')">Ejercicio 2</button>
+<button onclick="mostrarEjercicio('ejercicio3')">Ejercicio 3</button>
+<button onclick="mostrarEjercicio('ejercicio4')">Ejercicio 4</button>
+<button onclick="mostrarEjercicio('ejercicio5')">Ejercicio 5</button>
+<button onclick="mostrarEjercicio('ejercicio6')">Ejercicio 6</button>
+<button onclick="mostrarEjercicio('ejercicio7')">Ejercicio 7</button>
+<button onclick="mostrarEjercicio('ejercicio8')">Ejercicio 8</button>
+
+
+
+
+    </div>
+    <div id="ejercicio1" class="ejercicio" style="display: none;">
+    <h1>¡Hola a todos!</h1>
+    <p id="saludo-personalizado">Aquí aparecerá tu saludo.</p>
+    <button onclick="volverAlMenu()">Volver al menú</button>
+
+</div>
+
+<div id="ejercicio2" class="ejercicio" style="display:none;">
+    <h1>Contador de Clics</h1>
+    <p>Conteo actual: <span id="contador">0</span></p>
+    <button id="boton-incrementar">Incrementar</button>
+    <button onclick="volverAlMenu()">Volver al menú</button>
+
+</div>
+<div id="ejercicio3" class="ejercicio" style="display: none;">
+    <h1>Cambia el Color de Fondo</h1>
+    <button id="btn-rojo">Rojo</button>
+    <button id="btn-verde">Verde</button>
+    <button id="btn-azul">Azul</button>
+    <button onclick="volverAlMenu()">Volver al menú</button>
+</div>
+<div id="ejercicio4" class="ejercicio" style="display: none;">
+
+    <h1>Mi Lista de Tareas</h1>
+    <button id="agregar-tarea">Agregar Nueva Tarea</button>
+    <ul id="lista-tareas"> </ul>
+    <button onclick="volverAlMenu()">Volver al menú</button>
+</div>
+
+<div id="ejercicio5" class="ejercicio" style="display: none;">
+    <h1>Calculadora de Suma</h1>
+    <button id="realizar-suma">Sumar Números</button>
+    <p id="resultado-suma">El resultado aparecerá aquí.</p>
+    <button onclick="volverAlMenu()">Volver al menú</button>
+</div>
+<div id="ejercicio6" class="ejercicio" style="display: none;">
+
+     <h1>Ejercicio 6: Nombres Completos de Usuarios</h1>
+    <p>Haz clic en el botón para generar y mostrar la lista de nombres completos de los usuarios.</p>
+    <button id="generar-nombres">Generar Nombres Completos</button>
+    <h2>Lista de Nombres Completos:</h2>
+    <ul id="lista-nombres"></ul>    
+    <button onclick="volverAlMenu()">Volver al menú</button>
+</div>
+
+
+
+<div id="ejercicio7" class="ejercicio" style="display: none;">
+
+    <h1>Ejercicio 7: Tareas Pendientes y Urgentes</h1>
+     <p>Haz clic en el botón para ver solo las tareas que están pendientes y son urgentes.</p> 
+     <button id="mostrar-tareas-urgentes">Mostrar Tareas Urgentes</button> 
+     <h2>Tareas Pendientes y Urgentes:</h2> <ul id="lista-tareas-urgentes"></ul>
+     <button onclick="volverAlMenu()">Volver al menú</button>
+
+
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
